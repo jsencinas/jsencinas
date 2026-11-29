@@ -16,7 +16,9 @@
 I like software that has to **answer right away**: a robot with seconds left in a match, a model scoring live audio.
 Now I want to learn how systems like these hold up when someone tries to break them.
 
-- 🏆 **Latest:** HackMTY 2026 finalist, **4th of 38 teams**, with *Synthia*
+- 🚀 **Latest:** *EIAD Sentry*, real-time lab safety equipment detection on a Raspberry Pi 5, at **18.8 fps** with a Coral Edge TPU
+- 🏆 **HackMTY 2026:** finalist, **4th of 38 teams**, with *Synthia*
+- 🔬 **Researching:** whether a thermal camera can detect ransomware from a Raspberry Pi 4's temperature (early development)
 - 🛡️ **Learning:** penetration testing on Hack The Box
 - 🎓 **Studying:** B.S. in Computer Science and Technology, Tec de Monterrey (GDL), class of 2029
 
@@ -25,20 +27,22 @@ Now I want to learn how systems like these hold up when someone tries to break t
 <pre>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/prompt-dark.svg"><img src="./assets/prompt-light.svg" alt="jorge@gdl:~$" width="98" height="20" align="top"></picture> tree -L 1 projects/
 projects/
+├── <a href="https://github.com/jsencinas/eiad-sentry">eiad-sentry/</a>
 ├── <a href="https://github.com/jsencinas/Synthia_hackmty26">synthia/</a>
+├── thermal-ransomware/
 ├── <a href="https://github.com/jsencinas/autexa-customer-follow-up">autexa/</a>
 ├── <a href="https://github.com/Daedalus7102">frc-7102/</a>
 ├── <a href="https://github.com/jsencinas/Robotic_arm-Coordinates_based">robotic-arm/</a>
 └── <a href="https://github.com/jsencinas/dotfiles">dotfiles/</a>
 
-5 directories, 0 files
+7 directories, 0 files
 </pre>
 
 ### `~/skills`
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,c,cpp,py,mysql,html,css,arduino,lua,bash&theme=dark" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=linux,arch,git,github,neovim,fastapi,docker&theme=dark" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=linux,arch,git,github,neovim,fastapi,postgres,raspberrypi&theme=dark" alt="Tools" />
 </p>
 
 ### `~/stats`
