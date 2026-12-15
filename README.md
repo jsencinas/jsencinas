@@ -28,8 +28,8 @@ Now I want to learn how systems like these hold up when someone tries to break t
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/prompt-dark.svg"><img src="./assets/prompt-light.svg" alt="jorge@gdl:~$" width="98" height="20" align="top"></picture> tree -L 1 projects/
 projects/
 ├── <a href="https://github.com/jsencinas/ai_breach_detector">ai-breach-detector/</a>
-├── <a href="https://github.com/jsencinas/eiad-sentry">eiad-sentry/</a>
 ├── <a href="https://github.com/jsencinas/Synthia_hackmty26">synthia/</a>
+├── <a href="https://github.com/jsencinas/eiad-sentry">eiad-sentry/</a>
 ├── thermal-ransomware/
 ├── <a href="https://github.com/jsencinas/autexa-customer-follow-up">autexa/</a>
 ├── <a href="https://github.com/Daedalus7102">frc-7102/</a>
