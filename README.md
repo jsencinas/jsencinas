@@ -16,7 +16,7 @@
 I like software that has to **answer right away**: a robot with seconds left in a match, a model scoring live audio.
 Now I want to learn how systems like these hold up when someone tries to break them.
 
-- 🚀 **Latest:** *EIAD Sentry*, real-time lab safety equipment detection on a Raspberry Pi 5, at **18.8 fps** with a Coral Edge TPU
+- 🚀 **Latest:** *AI Breach Detector*, a browser extension that keeps personal data out of AI chatbots
 - 🏆 **HackMTY 2026:** finalist, **4th of 38 teams**, with *Synthia*
 - 🔬 **Researching:** whether a thermal camera can detect ransomware from a Raspberry Pi 4's temperature (early development)
 - 🛡️ **Learning:** penetration testing on Hack The Box
@@ -27,6 +27,7 @@ Now I want to learn how systems like these hold up when someone tries to break t
 <pre>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/prompt-dark.svg"><img src="./assets/prompt-light.svg" alt="jorge@gdl:~$" width="98" height="20" align="top"></picture> tree -L 1 projects/
 projects/
+├── <a href="https://github.com/jsencinas/ai_breach_detector">ai-breach-detector/</a>
 ├── <a href="https://github.com/jsencinas/eiad-sentry">eiad-sentry/</a>
 ├── <a href="https://github.com/jsencinas/Synthia_hackmty26">synthia/</a>
 ├── thermal-ransomware/
@@ -35,7 +36,7 @@ projects/
 ├── <a href="https://github.com/jsencinas/Robotic_arm-Coordinates_based">robotic-arm/</a>
 └── <a href="https://github.com/jsencinas/dotfiles">dotfiles/</a>
 
-7 directories, 0 files
+8 directories, 0 files
 </pre>
 
 ### `~/skills`
